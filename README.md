@@ -32,7 +32,7 @@ Custom logging and exception handling are included for production reliability.
 
 **Clone the repository**  
 ```bash
-git clone https://github.com/nithishkumar86/Medical-chatbot.git
+git clone https://github.com/ChinmaiNatukula/Medical-chatbot.git
 cd medical-chatbot
 ```
 
