@@ -1,0 +1,10 @@
+langchain_huggingface
+langchain_pinecone
+langchain_groq
+langchain-community
+langchain-core
+flask
+sentence-transformers
+torch==2.8.0
+sentence-transformers==4.1.0
+-e .
